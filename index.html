@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="container">
+    <h1>Movie Search</h1>
+
+    <form id="search-form">
+      <div class="form-row">
+        <label for="movie-query">Movie title:</label>
+        <input type="text" id="movie-query" name="title" placeholder="Enter a movie title" autocomplete="off" required>
+      </div>
+
+      <div class="form-row">
+        <label for="movie-type">Type:</label>
+        <div class="select-wrapper">
+          <select id="movie-type" name="type">
+            <option value="movie">Movie</option>
+            <option value="series">Series</option>
+            <option value="episode">Episode</option>
+          </select>
+        </div>
+      </div>
+
+      <button type="submit">Search</button>
+    </form>
+
+    <section id="results-section" hidden>
+      <h2>Search results</h2>
+      <p id="status-message" class="status-message" role="status"></p>
+      <p id="result-count" class="result-count"></p>
+      <div id="movies-grid" class="movies-grid"></div>
+      <nav id="pagination" class="pagination" aria-label="Search result pages" hidden></nav>
+
+      <section id="details-section" class="details-section" hidden>
+        <div class="details-heading">
+          <h2 id="details-title">Movie details</h2>
+          <button id="close-details" class="close-button" type="button">Close</button>
+        </div>
+        <div id="details-content"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

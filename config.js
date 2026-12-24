@@ -1,0 +1,1 @@
+window.MOVIE_API_KEY = "8a87710e";
